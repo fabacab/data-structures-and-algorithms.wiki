@@ -1,6 +1,6 @@
 Possibly less-shitty places to learn "data structures and algorithms" stuff:
 
-* [Grokking Algorithms](https://www.manning.com/books/grokking-algorithms)
+* [Grokking Algorithms](https://www.manning.com/books/grokking-algorithms) ([`"grokking algorithms" filetype:pdf`](https://www.google.com/search?q="grokking+algorithms"+filetype%3Apdf))
 
 * * *
 
